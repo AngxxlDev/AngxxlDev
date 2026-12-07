@@ -62,7 +62,7 @@ int main() {
 
 ### `// 02. SOBRE MÍ`
 
-Soy **estudiante de Informática** en formación hacia **Ingeniería en Sistemas**. Actualmente **no cuento aún con título de TSU ni de Ingeniería**; estoy construyendo mis bases paso a paso, enfocándome en entender cómo funcionan las cosas desde abajo, resolver problemas con lógica y mejorar mi disciplina técnica día a día.
+Soy **estudiante de Informática** en formación hacia **Ingeniería en Informatica**. Actualmente **no cuento aún con título de TSU ni de Ingeniería**; estoy construyendo mis bases paso a paso, enfocándome en entender cómo funcionan las cosas desde abajo, resolver problemas con lógica y mejorar mi disciplina técnica día a día.
 
 ---
 
